@@ -1,0 +1,38 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    setlocale(0, "");
+    double a, b;
+    char op;
+
+    cout << "Введите первое число: ";
+    cin >> a;
+    cout << "Введите операцию (+, -, *, /, %): ";
+    cin >> op;
+    cout << "Введите второе число: ";
+    cin >> b;
+
+    if (op == '+') {
+        cout << "Результат: " << a + b << endl;
+    }
+    else if (op == '-') {
+        cout << "Результат: " << a - b << endl;
+    }
+    else if (op == '*') {
+        cout << "Результат: " << a * b << endl;
+    }
+    else if (op == '/') {
+        if (b == 0) cout << "Ошибка! Деление на ноль запрещено.\n";
+        else cout << "Результат: " << a / b << endl;
+    }
+    else if (op == '%') {
+        if (b == 0) cout << "Ошибка! Деление на ноль запрещено.\n";
+        else cout << "Результат: " << (int)a % (int)b << endl;
+    }
+    else {
+        cout << "Неизвестная операция!\n";
+    }
+
+    return 0;
+}
